@@ -1,0 +1,133 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body { 
+    max-width: 1200px;
+    margin: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    position: relative;
+    top:250px;
+}
+
+.my-div {
+    position: relative;
+    width: 360px;
+    height: 250px;
+    border: 1px solid red;
+    background-color: white;
+}
+
+.my-div .my-class {
+    position: absolute;
+    /* top: 10px; */
+    bottom: 10px;
+    left: 100px;
+}
+
+.navbar {
+    position:fixed;
+    top:0;
+    width:100%;
+    background-color: #fefefe;
+}
+
+ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Portfolio</title>
+</head>
+<style>
+    html {
+        scrollbar-behavior: smooth;
+    }
+
+    h1 {
+        color: red !important;
+    }
+</style>
+
+<body>
+    <!-- navbar -->
+    <!-- block and inline elements -->
+    <h1 style="color: green; border: 1px solid black; padding: 100px; margin: 50px; text-align: center;">Hello World!
+    </h1>
+    <h2>Hello</h2>
+    <h3>this is heading 3</h3>
+    <h4>this is heading 4</h4>
+    <h5></h5>
+    <p>
+        <span>Hello,</span>
+        <span>World</span>
+    </p>
+
+    <!-- ordered and unordered list  -->
+    <p>Unordered List</p>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+
+    <p>Ordered List</p>
+    <ol>
+        <li>list item 1</li>
+        <li>list item 2</li>
+        <li>list item 3</li>
+    </ol>
+
+
+    <div class="my-div">
+        <p> this is my content </p>
+        <p class="my-class"> this is my class!</p>
+    </div>
+
+    <nav class="navbar">
+        <ul>
+            <li>
+                <a href="#about">About</a>
+            </li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+</body>
+
+</html>
+
+@media screen and (max-width: 425px){
+ ul {
+    flex-direction: column; 
+
+    gap: 200px;
+ }
+
+  h1 {
+    font-size: 16px;
+    padding: 20px;
+    margin:10px;
+  }
+}
+
+
+/* media query */
